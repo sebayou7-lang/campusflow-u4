@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: campusflow_dev
+      POSTGRES_USER: campus_dev
+      POSTGRES_PASSWORD: campus_dev
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - campusflow_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U campus_dev -d campusflow_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 8
+volumes:
+  campusflow_pg_data:

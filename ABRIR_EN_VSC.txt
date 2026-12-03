@@ -1,0 +1,12 @@
+CAMPUSFLOW - SEBASTIÁN ARTEAGA
+
+1. Descomprime esta carpeta.
+2. En Visual Studio Code elige Archivo > Abrir carpeta.
+3. Selecciona CampusFlow_U4_Sebastian_Arteaga.
+4. Sigue los pasos del README.md o GUIA_PUBLICACION.md.
+
+IMPORTANTE:
+- Necesitas Node.js y una base de datos PostgreSQL.
+- Abre dos terminales: una para api y otra para frontend.
+- No borres ni subas los archivos .env con contraseñas.
+- El informe PDF se hace después de publicar y obtener las evidencias.
